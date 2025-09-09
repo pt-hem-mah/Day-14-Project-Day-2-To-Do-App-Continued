@@ -36,3 +36,149 @@
     transform: rotate(360deg);
   }
 }
+
+
+/* Container */
+.todo-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background: #fdfdfd;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.todo-container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  padding: 8px;
+  width: 70%;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.input-section button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-section button:hover {
+  background-color: #218838;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+ .task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffe6e6;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.task-item.completed {
+  background: #d4edda;
+  color: #555;
+  text-decoration: line-through;
+}
+
+.task-item input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.task-item span {
+  flex-grow: 1;
+  text-align: left;
+}
+
+/* Delete button */
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+
+/* Empty message */
+.empty {
+  margin-top: 20px;
+  color: #777;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #e0e0e0;
+}
+
+.filters button.active {
+  background: #007bff;
+  color: white;
+}
+
+/* Editing input */
+.task-item input[type="text"] {
+  flex-grow: 1;
+  padding: 4px 6px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+.edit-btn {
+  background: orange;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 8px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.edit-btn:hover {
+  background: darkorange;
+}
